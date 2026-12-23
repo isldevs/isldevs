@@ -1,6 +1,6 @@
 [versions]
 spring-boot = "4.0.6"
-spring-security = "7.0.5"
+spring-security = "7.2.1"
 oauth2-authorization-server = "1.5.2"
 spring-integration-core = "6.5.4"
 webflux = "6.2.11"
